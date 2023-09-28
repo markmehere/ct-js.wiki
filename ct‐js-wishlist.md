@@ -10,6 +10,7 @@ My near-term wishlist for ct-js (from favourite to least favourite):
 8. Use Tauri instead of Electron [(liked this idea of FlipFloop's)](https://github.com/ct-js/ct-js/issues/379)
 9. Hotspots on textures (so you can develop click-on-an-image adventure games)
 10. Scripting (as in from an external program)
+11. Modernise and simplify the code-base
 
 ### Approach to get there
 
@@ -31,4 +32,4 @@ The following aren't too difficult but require a little thought:
 3. Use Tauri instead of Electron [(liked this idea of FlipFloop's)](https://github.com/ct-js/ct-js/issues/379)
 4. Hotspots on textures (so you can develop click-on-an-image adventure games)
 
-The external scripting is low-priority and probably very far off.
+The external scripting is low-priority and probably very far off. The modernising the code base will probably happen incrementally.
