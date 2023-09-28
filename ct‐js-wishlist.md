@@ -11,7 +11,7 @@ My near-term wishlist for ct-js (from favourite to least favourite):
 9. Hotspots on textures (so you can develop click-on-an-image adventure games)
 10. Scripting (as in from an external program)
 11. Modernise and simplify the code-base
-12. Revised font and style editor (including allowing support for downloaded Google Fonts)
+12. Revised font and style editor (including allowing support for fonts downloaded in-game from Google Fonts)
 
 ### Approach to get there
 
